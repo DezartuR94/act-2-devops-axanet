@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+clientes/
+.DS_Store
+.env

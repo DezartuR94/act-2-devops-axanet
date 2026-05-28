@@ -1,0 +1,18 @@
+name: Actualizar Cliente
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  actualizar_cliente:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Mensaje de actualización
+        run: |
+          echo "Un cliente recurrente ha sido actualizado."
+          echo "Notificando a Arturo Vasquez"
+          echo "Notificando a Ana Lopez"
+          echo "Notificando a Carlos Martinez"
